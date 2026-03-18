@@ -222,7 +222,4 @@ For collaboration inquiries, data corrections, or expert input, contact via GitH
 
 **EntheoGen is a living tool. This manifesto will evolve as the project grows.**
 
-Version 1.0 | March 2026
-
-#EntheoGen #betatesting #workflows 
-
+Version 0.1 | 2026
