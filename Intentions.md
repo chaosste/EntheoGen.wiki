@@ -13,7 +13,7 @@ We center the contexts where these substances are actually used: Indigenous cere
 - Provide overly cautious blanket warnings without practical guidance, or
 - Focus on "abuse" framing that alienates ceremonial and intentional users.
 
-**The gap**: People making real-world decisions—facilitators screening ceremony participants, therapists integrating clients on medications, informed users navigating polypharmacy—lack a single, transparent, evidence-graded reference that:
+**The solution**: A single, transparent, evidence-graded reference for people making real-world decisions, like facilitators screening ceremony participants, therapists integrating clients on medications, informed users navigating polypharmacy, that:
 - Distinguishes "blunted effects" from "life-threatening toxicity."
 - Provides timing and washout guidance for sequenced multi-medicine work.
 - Separates strong formal evidence from mechanistic inference from underground consensus.
