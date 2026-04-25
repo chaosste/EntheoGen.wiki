@@ -1,6 +1,14 @@
 * * *
 
-**EntheoGen v3 — Impact Statement**
+**🚀 EntheoGen v3 —**
+=====================
+
+**Evidence-Gated Knowledge System**
+==================================================================================
+
+### **🧠 From dataset → governed system**
+
+v3 marks a structural shift: interactions are no longer just aggregated—they are now **validated, gated, and review-dependent**.
 
 Transitions from a static dataset to a **strictly evidence-gated knowledge system**
 
@@ -11,16 +19,6 @@ Introduces **deterministic validation + transparent audit pipelines** (no silent
 Separates **mechanistic inference from verified evidence** to preserve harm-reduction integrity
 
 Establishes a foundation for **clinically and ceremonially credible interaction intelligence**
-
-**🚀 EntheoGen v3 —**
-=====================
-
-**Evidence-Gated Knowledge System**
-==================================================================================
-
-### **🧠 From dataset → governed system**
-
-v3 marks a structural shift: interactions are no longer just aggregated—they are now **validated, gated, and review-dependent**.
 
 * * *
 
