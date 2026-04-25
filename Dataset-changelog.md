@@ -1,12 +1,12 @@
 * * *
 
-**🚀 EntheoGen v3 —**
+**- EntheoGen v3 —**
 =====================
 
 **Evidence-Gated Knowledge System**
 ==================================================================================
 
-### **🧠 From dataset → governed system**
+### **From dataset → governed system**
 
 v3 marks a structural shift: interactions are no longer just aggregated—they are now **validated, gated, and review-dependent**
 
@@ -22,7 +22,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**🔐 Evidence Gating (NEW)**
+**Evidence Gating (NEW)**
 ----------------------------
 
 *   Introduced **strict claim promotion pipeline**
@@ -31,7 +31,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**🔍 Claim Audit & Promotion Workflow**
+**Claim Audit & Promotion Workflow**
 ---------------------------------------
 
 *   Added:
@@ -45,7 +45,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**🧬 Normalized Interaction Linking**
+**Normalized Interaction Linking**
 -------------------------------------
 
 *   Canonical **order-independent pair keys**
@@ -56,7 +56,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**📊 Full Pipeline Transparency**
+**Full Pipeline Transparency**
 ---------------------------------
 
 *   `kb:link` now reports:
@@ -68,7 +68,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**🧪 Integrity Gate (npm test)**
+**Integrity Gate (npm test)**
 --------------------------------
 
 *   `npm test` now enforces:
@@ -80,7 +80,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**🧾 Claim Enrichment (Pre-Review Layer)**
+**Claim Enrichment (Pre-Review Layer)**
 ------------------------------------------
 
 *   All pending claims upgraded with:
@@ -91,7 +91,7 @@ Establishes a foundation for **clinically and ceremonially credible interaction 
 
 * * *
 
-**📉 Honest System State**
+**Honest System State**
 --------------------------
 
 *   Interactions: **~700**
@@ -102,7 +102,7 @@ This is intentional: **no evidence → no linkage**
 
 * * *
 
-**🛡️ Harm Reduction Integrity**
+**Harm Reduction Integrity**
 --------------------------------
 
 *   No confidence inflation from weak or synthetic sources
@@ -111,7 +111,7 @@ This is intentional: **no evidence → no linkage**
 
 * * *
 
-**⚠️ What’s Next (v3 → v3.1)**
+**What’s Next (v3 → v3.1)**
 ------------------------------
 
 *   Human review pass on enriched claims
@@ -121,7 +121,7 @@ This is intentional: **no evidence → no linkage**
 
 * * *
 
-**🧭 Summary**
+**Summary**
 --------------
 
 v3 doesn’t add more data—it adds **epistemic discipline**.
