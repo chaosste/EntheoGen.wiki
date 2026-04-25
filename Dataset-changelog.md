@@ -8,7 +8,7 @@
 
 ### **🧠 From dataset → governed system**
 
-v3 marks a structural shift: interactions are no longer just aggregated—they are now **validated, gated, and review-dependent**.
+v3 marks a structural shift: interactions are no longer just aggregated—they are now **validated, gated, and review-dependent**
 
 Transitions from a static dataset to a **strictly evidence-gated knowledge system**
 
