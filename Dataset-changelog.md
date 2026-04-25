@@ -1,6 +1,137 @@
-Semantic evolution of the **interaction_pairs** exports, Hugging Face bundle,
-diagnostics, and evaluation artefacts. Bump `src/datasetVersion.ts` when
-releasing a new dataset version.
+* * *
+
+**EntheoGen v3 — Impact Statement**
+
+Transitions from a static dataset to a **strictly evidence-gated knowledge system**
+
+Enforces **human-reviewed, citation-backed claims** before any interaction is linked
+
+Introduces **deterministic validation + transparent audit pipelines** (no silent failures)
+
+Separates **mechanistic inference from verified evidence** to preserve harm-reduction integrity
+
+Establishes a foundation for **clinically and ceremonially credible interaction intelligence**
+
+**🚀 EntheoGen v3 —**
+=====================
+
+**Evidence-Gated Knowledge System**
+==================================================================================
+
+### **🧠 From dataset → governed system**
+
+v3 marks a structural shift: interactions are no longer just aggregated—they are now **validated, gated, and review-dependent**.
+
+* * *
+
+**🔐 Evidence Gating (NEW)**
+----------------------------
+
+*   Introduced **strict claim promotion pipeline**
+*   Only **human-reviewed, citation-backed claims** can enter canonical dataset
+*   `kb:link` now enforces **zero-trust ingestion**
+
+* * *
+
+**🔍 Claim Audit & Promotion Workflow**
+---------------------------------------
+
+*   Added:
+    *   `claims:audit` → surfaces eligibility + failure reasons
+    *   `claims:promote-reviewed` → controlled promotion into `reviewed/`
+*   Deterministic criteria:
+    *   ≥1 citation
+    *   normalized `supports_pairs`
+    *   stable ID
+    *   not rejected
+
+* * *
+
+**🧬 Normalized Interaction Linking**
+-------------------------------------
+
+*   Canonical **order-independent pair keys**
+*   Alias resolution (e.g. `ssris → ssri`)
+*   Deterministic matching between:
+    *   claim `supports_pairs`
+    *   interaction dataset pairs
+
+* * *
+
+**📊 Full Pipeline Transparency**
+---------------------------------
+
+*   `kb:link` now reports:
+    *   claims loaded
+    *   eligible claims
+    *   candidate matches
+    *   unmatched pairs
+*   No more silent failures
+
+* * *
+
+**🧪 Integrity Gate (npm test)**
+--------------------------------
+
+*   `npm test` now enforces:
+    *   KB validation
+    *   interaction validation
+*   Current state:
+    *   **0 errors**
+    *   **0 critical flags**
+
+* * *
+
+**🧾 Claim Enrichment (Pre-Review Layer)**
+------------------------------------------
+
+*   All pending claims upgraded with:
+    *   normalized `supports_pairs`
+    *   structured `provenance.cited_sources`
+*   Low-authority / AI-derived sources explicitly marked:
+    *   `requires_verification: true`
+
+* * *
+
+**📉 Honest System State**
+--------------------------
+
+*   Interactions: **~700**
+*   Low-confidence: **399**
+*   Reviewed claims: **0**
+*   Linked claims: **0**
+This is intentional: **no evidence → no linkage**
+
+* * *
+
+**🛡️ Harm Reduction Integrity**
+--------------------------------
+
+*   No confidence inflation from weak or synthetic sources
+*   Mechanistic inference separated from evidence-backed claims
+*   Designed for **ceremonial + clinical safety contexts**
+
+* * *
+
+**⚠️ What’s Next (v3 → v3.1)**
+------------------------------
+
+*   Human review pass on enriched claims
+*   First wave of **linked, citation-backed interactions**
+*   Reduction of low-confidence surface area
+*   Optional assisted-review tooling
+
+* * *
+
+**🧭 Summary**
+--------------
+
+v3 doesn’t add more data—it adds **epistemic discipline**.
+The system now knows the difference between:
+*   _something that exists_
+*   and _something that is justified_
+
+* * *
 
 ⸻
 
