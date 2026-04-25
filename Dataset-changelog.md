@@ -4,7 +4,9 @@ releasing a new dataset version.
 
 ⸻
 
-# Added for v2.2.0
+# v2.2.0
+
+## Added for v2.2.0
 
 This release introduces major structural, epistemic, and pipeline improvements to the interaction dataset, addressing critical gaps identified in the prior audit.
 
