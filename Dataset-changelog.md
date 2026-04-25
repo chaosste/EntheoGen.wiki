@@ -4,13 +4,11 @@ releasing a new dataset version.
 
 ⸻
 
-Added for v2.2.0
+# Added for v2.2.0
 
 This release introduces major structural, epistemic, and pipeline improvements to the interaction dataset, addressing critical gaps identified in the prior audit.
 
-⸻
-
-1. Elimination of UNKNOWN Classifications (Tier 1)
+## 1. Elimination of UNKNOWN Classifications (Tier 1)
 
 * Replaced all non-SELF UNKNOWN interaction classifications with:
     * INFERRED (mechanistic inference)
@@ -26,9 +24,7 @@ Impact:
 * Eliminates epistemically empty records
 * Ensures all interactions have at least a mechanistic basis
 
-⸻
-
-2. Hybrid Classification Model (Deterministic + Heuristic)
+## 2. Hybrid Classification Model (Deterministic + Heuristic)
 
 * Implemented a two-layer system:
     * Deterministic mapping table for known/high-confidence interactions
@@ -48,9 +44,7 @@ Impact:
 * Improves reproducibility and auditability
 * Enables scalable coverage without sacrificing clarity
 
-⸻
-
-3. Decomposition of Aggregated Drug Classes (Tier 2)
+## 3. Decomposition of Aggregated Drug Classes (Tier 2)
 
 Replaced compound nodes with explicit entities:
 
@@ -69,9 +63,7 @@ Impact:
 * Enables more accurate interaction modeling
 * Supports future evidence granularity
 
-⸻
-
-4. Introduction of THEORETICAL Interaction Classification (Tier 2)
+## 4. Introduction of THEORETICAL Interaction Classification (Tier 2)
 
 Added new classification:
 
@@ -91,9 +83,7 @@ Impact:
 * Introduces intermediate epistemic state between known and inferred
 * Prevents overconfidence while preserving useful signal
 
-⸻
-
-5. Evidence Model Expansion (Tier 3)
+## 5. Evidence Model Expansion (Tier 3)
 
 Replaced collapsed evidence states with explicit differentiation:
 
@@ -117,9 +107,7 @@ Impact:
 * Separates absence of data from absence of curation
 * Improves epistemic transparency
 
-⸻
-
-6. Validation System Normalization (Tier 3)
+## 6. Validation System Normalization (Tier 3)
 
 Replaced flat validation flags with severity-tiered structure:
 
@@ -147,9 +135,7 @@ Impact:
 * Reduces noise in validation output
 * Enables prioritised debugging and QA
 
-⸻
-
-7. Source-Linking Pipeline (Tier 4)
+## 7. Source-Linking Pipeline (Tier 4)
 
 Implemented hierarchical source resolution:
 
@@ -179,9 +165,7 @@ Impact:
 * Resolves prior “source_gap everywhere” failure
 * Aligns evidence presence with epistemic honesty
 
-⸻
-
-8. Provenance & Epistemic Transparency Enhancements
+## 8. Provenance & Epistemic Transparency Enhancements
 
 All interactions now explicitly encode:
 
@@ -195,9 +179,7 @@ Impact:
 * Full traceability from output → reasoning → evidence
 * Supports audit, debugging, and downstream clinical interpretation
 
-⸻
-
-Summary
+## Summary
 
 v2.2.0 transforms the dataset from:
 
@@ -214,8 +196,6 @@ Key outcomes:
 * Evidence states are differentiated and transparent
 * Validation is prioritised and structured
 * Source linkage is enforced across the dataset
-
-⸻
 
 Next phase (post-v2.2.0):
 
