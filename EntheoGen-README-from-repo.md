@@ -1,7 +1,15 @@
 <div align="center">
 	
 <!-- BADGES:START -->
-
+![Dataset](https://img.shields.io/badge/Dataset-beta--0.1-blue)
+![Interactions](https://img.shields.io/badge/Interactions-693-informational)
+![Substances](https://img.shields.io/badge/Substances-37-informational)
+![App data](https://img.shields.io/badge/App%20data-static%20JSON%20snapshot-lightgrey)
+![TypeScript](https://img.shields.io/badge/TypeScript-compile%20pass-brightgreen)
+![Checks](https://img.shields.io/badge/Checks-adapter%20%2B%20mapping%20scripts-green)
+![KB parallel](https://img.shields.io/badge/KB%20parallel-schema%20v2-blue)
+![Review stance](https://img.shields.io/badge/Review%20stance-human--in--loop-orange)
+![Use](https://img.shields.io/badge/Use-educational%20%E2%80%94%20not%20clinical%20advice-critical)
 <!-- BADGES:END -->
 	
 # 🌿 EntheoGen Plant Medicine Interaction Guide
@@ -37,9 +45,9 @@ The web application estimates the effects of mixing the two substances entered i
 
 Data is personal and not stored remotely (i.e., not recorded or held by us). 
 
-EntheoGen's data model is mapped specifically to sacramental substances often used in psychedelic ceremonies, medication classes, and commonly used consciousness-altering substances.
+EntheoGen's data model is mapped specifically to sacramental substances often used in psychedelic ceremonies, pharmaceutical medications, and commonly used consciousness-altering substances.
 
-# Why EntheoGen is different
+# Why EntheoGen is different:
 
 ⚙️ Ceremonial-context interaction coverage — models sacramental psychedelic use scenarios
 
@@ -63,7 +71,21 @@ EntheoGen's data model is mapped specifically to sacramental substances often us
 
 💾 Privacy-first architecture — no remote storage of user inputs
 
----
+⸻
+
+## EntheoGen v3 — Impact Statement
+
+Transitions from a static dataset to a **strictly evidence-gated knowledge system**
+
+Enforces **human-reviewed, citation-backed claims** before any interaction is linked
+
+Introduces **deterministic validation + transparent audit pipelines** (no silent failures)
+
+Separates **mechanistic inference from verified evidence** to preserve harm-reduction integrity
+
+Establishes a foundation for **clinically and ceremonially credible interaction intelligence**
+
+[Full version release notes and more in project wiki](https://github.com/chaosste/EntheoGen/wiki).
 
 # We need YOUR entheogenic knowledge
 
@@ -73,9 +95,7 @@ Academic literature is still sparse in some areas of plant-medicine interaction 
 
 Community expertise helps prioritize future rule additions and dataset extensions.
 
-Please leave feedback in:
-
-https://github.com/chaosste/EntheoGen/discussions/1
+Please leave feedback in [Discussions](https://github.com/chaosste/EntheoGen/discussions/1)
 
 # Tech Stack
 | Layer | Technology Frontend |
@@ -86,7 +106,7 @@ https://github.com/chaosste/EntheoGen/discussions/1
 | Evaluation Harness | Local fixture/scoring framework |
 | AI | Google Gemini API (explanatory summarization only) |
 | Design | Tailwind CSS, Lucide Icons |
-| Deployment | Azure App Service (Linux) |
+| Deployment | Azure App Service (Linux, Node 22) |
 
 # Quickstart
 ```
@@ -138,7 +158,7 @@ In moments of clinical emergency, seek urgent professional medical care.
 <div align="center">
 
 Built by Steve Beale
-https://newpsychonaut.com
+[www.newpsychonaut.com](https://www.newpsychonaut.com/)
 
 © 2026 Stephen Beale · MIT License
 
