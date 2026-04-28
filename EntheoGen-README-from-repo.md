@@ -73,20 +73,6 @@ EntheoGen's data model is mapped specifically to sacramental substances often us
 
 ⸻
 
-## EntheoGen v3 — Impact Statement
-
-Transitions from a static dataset to a **strictly evidence-gated knowledge system**
-
-Enforces **human-reviewed, citation-backed claims** before any interaction is linked
-
-Introduces **deterministic validation + transparent audit pipelines** (no silent failures)
-
-Separates **mechanistic inference from verified evidence** to preserve harm-reduction integrity
-
-Establishes a foundation for **clinically and ceremonially credible interaction intelligence**
-
-[Full version release notes and more in project wiki](https://github.com/chaosste/EntheoGen/wiki).
-
 # We need YOUR entheogenic knowledge
 
 Unlike generative AI tools, EntheoGen interaction classifications remain strictly rule-based and evidence-grounded.
