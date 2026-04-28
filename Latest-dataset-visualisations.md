@@ -14,9 +14,6 @@
 
 ![High-risk interaction rate](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/High-risk%20interaction%20rate-28_04_2026%2C%2017_59_24.png)
 
-## Interaction Risk by Substance Class
-
-![Interaction Risk by Substance Class](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Interaction%20Risk%20by%20Substance%20Class-28_04_2026%2C%2017_58_16.png)
 
 ## Risk vs Mechanism Diversity per Substance
 
@@ -34,9 +31,9 @@
 
 ![Mechanism Category Frequency](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Mechanism%20Category%20Frequency-28_04_2026%2C%2017_58_42.png)
 
-## Mechanism vs Risk Label
+## Risk Label Breakdown
 
-![Mechanism vs Risk Label](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Mechanism%20vs%20Risk%20Label-28_04_2026%2C%2017_59_14.png)
+![Risk Label Breakdown](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Risk%20Label%20Breakdown-28_04_2026%2C%2017_59_42.png)
 
 ## Classification confidence
 
@@ -45,7 +42,3 @@
 ## Provenance Tier Breakdown
 
 ![Provenance Tier Breakdown](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Provenance%20Tier%20Breakdown-28_04_2026%2C%2017_59_59.png)
-
-## Risk Label Breakdown
-
-![Risk Label Breakdown](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Risk%20Label%20Breakdown-28_04_2026%2C%2017_59_42.png)
