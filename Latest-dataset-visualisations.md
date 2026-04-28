@@ -14,22 +14,21 @@
 
 ![High-risk interaction rate](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/High-risk%20interaction%20rate-28_04_2026%2C%2017_59_24.png)
 
+## Average Risk per Substance
+
+![Average Risk per Substance](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Average%20Risk%20per%20Substance-28_04_2026.png)
 
 ## Risk vs Mechanism Diversity per Substance
 
 ![Risk vs Mechanism Diversity per Substance](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Risk%20vs%20Mechanism%20Diversity%20per%20Substance-28_04_2026%2C%2017_58_34.png)
 
-## Risk by Primary Mechanism Category
-
-![Risk by Primary Mechanism Category](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Risk%20by%20Primary%20Mechanism%20Category-28_04_2026%2C%2017_59_07.png)
-
-## Average Risk per Substance
-
-![Average Risk per Substance](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Average%20Risk%20per%20Substance-28_04_2026.png)
-
 ## Mechanism Category Frequency
 
 ![Mechanism Category Frequency](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Mechanism%20Category%20Frequency-28_04_2026%2C%2017_58_42.png)
+
+## Risk by Primary Mechanism Category
+
+![Risk by Primary Mechanism Category](https://github.com/chaosste/EntheoGen-Dataset-Beta-0-1/blob/main/content_downloads/beta-v-1-0-release-graphs/Risk%20by%20Primary%20Mechanism%20Category-28_04_2026%2C%2017_59_07.png)
 
 ## Risk Label Breakdown
 
