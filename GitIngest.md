@@ -1,4 +1,281 @@
-(Files content cropped to 300k characters, download full ingest to see more)
+```
+Repository: chaosste/entheogen
+Commit: 719ee831c5603caae58e3922187ce1fcd4754ee9
+Files analyzed: 197
+
+Estimated tokens: 307.9k
+```
+
+```
+Directory structure:
+└── chaosste-entheogen/
+    ├── README.md
+    ├── README.txt
+    ├── 2. Updated-at automation
+    ├── AGENTS.md
+    ├── AUTOMATION_GOVERNANCE.md
+    ├── AUTOMATION_PHASE_1_BACKLOG.md
+    ├── AUTOMATION_README.md
+    ├── CHANGELOG.md
+    ├── index.html
+    ├── LICENSE
+    ├── metadata.json
+    ├── package.json
+    ├── substances.csv
+    ├── tsconfig.json
+    ├── vite.config.ts
+    ├── wrangler.jsonc
+    ├── .env.example
+    ├── docs/
+    │   ├── AUTOMATION_WORKFLOW.md
+    │   ├── governance.md
+    │   ├── REPO_LAYOUT.md
+    │   ├── schema.md
+    │   ├── automation/
+    │   │   ├── AGENT_AND_SAFETY_OUTPUTS.md
+    │   │   ├── AUTOMATION_AGENTS.md
+    │   │   ├── BACKEND_AND_DATA_FOUNDATIONS.md
+    │   │   ├── BACKEND_INTERFACE.md
+    │   │   ├── DATASET_INTERACTION_FLOW.md
+    │   │   ├── INTAKE_AND_INTEGRATION.md
+    │   │   ├── QUALITY_AND_RELIABILITY.md
+    │   │   ├── RAPID_MANUAL_INTAKE.md
+    │   │   ├── SUBMISSION_HOW_TO.md
+    │   │   ├── SUBMISSION_INTAKE_FLOW.md
+    │   │   ├── SUPABASE_PHASE1_CSV_PIPELINE.md
+    │   │   └── WORKSPACE_BASELINE.md
+    │   ├── metabase/
+    │   │   ├── README.md
+    │   │   ├── class_interaction_matrix.sql
+    │   │   ├── interactions_enriched.sql
+    │   │   ├── PAIR_AND_BUCKET_DEFINITIONS.md
+    │   │   ├── supabase-install-class-interaction-matrix-view.sql
+    │   │   └── supabase-install-interactions-enriched-view.sql
+    │   ├── private-student-beta/
+    │   │   ├── README.md
+    │   │   ├── ENVIRONMENTS.md
+    │   │   ├── GITLAB_GUARDRAILS.md
+    │   │   ├── LINEAR_JIRA_SYNC_POLICY.md
+    │   │   └── LINEAR_WORKFLOW_LINKS.md
+    │   ├── testing/
+    │   │   └── TEST_SUITE_MAP.md
+    │   └── workflows/
+    │       ├── handover-next-session.md
+    │       └── submission-to-review.md
+    ├── exports/
+    │   └── supabase_gjfwjuxnwymaqeocubuw_2026-05-03/
+    │       └── README.md
+    ├── knowledge-base/
+    │   ├── README.md
+    │   ├── archive/
+    │   │   └── absorbed-updates/
+    │   │       └── README.md
+    │   ├── extracted/
+    │   │   ├── claims/
+    │   │   │   ├── .gitkeep
+    │   │   │   ├── pending/
+    │   │   │   │   ├── alma_ayahuasca_interactions_dataset.claims.json
+    │   │   │   │   ├── Benjamin-Malcolm-PharmD-MPH-2023-Ayahuasca-and-Drug-Interaction.claims.json
+    │   │   │   │   ├── gillman_2005_maoi_opioid_serotonin_toxicity.claims.json
+    │   │   │   │   ├── Halman-et-al-2023-Drug-drug-interactions-involving-classic-psychedelics-a-systematic-review.claims.json
+    │   │   │   │   ├── perplexity_ayahuasca_interactions_synthesis_2026.claims.json
+    │   │   │   │   ├── Ruffell-et-al-2020-The Pharmacological-interaction-of-compounds-in-ayahuasca-a-systemic-review.claims.json
+    │   │   │   │   ├── schmid_2015_bupropion_mdma_interactions.claims.json
+    │   │   │   │   └── .gitkeep
+    │   │   │   ├── rejected/
+    │   │   │   │   └── .gitkeep
+    │   │   │   └── reviewed/
+    │   │   │       └── .gitkeep
+    │   │   ├── contraindications/
+    │   │   │   └── .gitkeep
+    │   │   ├── mechanisms/
+    │   │   │   └── .gitkeep
+    │   │   └── risk-guidance/
+    │   │       └── .gitkeep
+    │   ├── indexes/
+    │   │   ├── citation_registry.json
+    │   │   ├── deterministic-mappings.json
+    │   │   ├── source_manifest.json
+    │   │   └── source_tags.json
+    │   ├── reports/
+    │   │   ├── json_consolidation_report.json
+    │   │   ├── perplexity_ingestion_report.json
+    │   │   └── provisional_interactions_insert_report.json
+    │   ├── schemas/
+    │   │   ├── claim.schema.json
+    │   │   └── source.schema.json
+    │   └── sources/
+    │       ├── Reference_List.md
+    │       ├── academic-papers/
+    │       │   ├── gillman_2005_maoi_opioid_serotonin_toxicity.md
+    │       │   ├── Halman-et-al-2023-Drug-drug-interactions-involving-classic-psychedelics-a-systematic-review.md
+    │       │   ├── Ruffell-et-al-2020-The Pharmacological-interaction-of-compounds-in-ayahuasca-a-systemic-review.md
+    │       │   ├── schmid_2015_bupropion_mdma_interactions.md
+    │       │   └── .gitkeep
+    │       ├── clinical-guidelines/
+    │       │   └── .gitkeep
+    │       ├── expert-guidelines/
+    │       │   ├── alma_ayahuasca_interactions_dataset.md
+    │       │   ├── Benjamin-Malcolm-PharmD-MPH-2023-Ayahuasca-and-Drug-Interaction.md
+    │       │   ├── perplexity_ayahuasca_interactions_synthesis_2026.md
+    │       │   └── .gitkeep
+    │       ├── legal-policy/
+    │       │   └── .gitkeep
+    │       ├── pharmacology-reference/
+    │       │   └── .gitkeep
+    │       └── traditional-contexts/
+    │           └── .gitkeep
+    ├── packages/
+    │   └── agents/
+    │       ├── knowledge_steward/
+    │       │   ├── README.md
+    │       │   ├── output-contract.json
+    │       │   ├── system.md
+    │       │   └── examples/
+    │       │       └── interaction-draft.example.json
+    │       ├── safety_rules/
+    │       │   ├── README.md
+    │       │   ├── rules.json
+    │       │   └── examples/
+    │       │       └── high-risk-interaction.example.json
+    │       └── safety_sentinel/
+    │           ├── README.md
+    │           ├── output-contract.json
+    │           ├── system.md
+    │           └── examples/
+    │               └── safety-signal.example.json
+    ├── public/
+    │   └── public.html
+    ├── scripts/
+    │   ├── addProvisionalInteractions.ts
+    │   ├── audit_claims_pending.ts
+    │   ├── badges.ts
+    │   ├── betaDatasetMapping.ts
+    │   ├── buildAppDatasetFromBeta.ts
+    │   ├── checkWorkspaceBaseline.ts
+    │   ├── consolidateJsonUpdates.ts
+    │   ├── datasetPaths.ts
+    │   ├── extract_claims.py
+    │   ├── extract_claims.ts
+    │   ├── generateDatasetChangelog.ts
+    │   ├── generateInteractionReports.ts
+    │   ├── ingest_alma_interactions.ts
+    │   ├── ingest_perplexity_research.ts
+    │   ├── kb-utils.ts
+    │   ├── link_claims_to_interactions.ts
+    │   ├── migrateInteractionsToV2.ts
+    │   ├── parseInteractionReports.ts
+    │   ├── perplexity-utils.ts
+    │   ├── promote_eligible_reviewed_claims.ts
+    │   ├── promote_reviewed_claims.ts
+    │   ├── run_kb_tests.ts
+    │   ├── testAlmaIngestion.ts
+    │   ├── testBetaDatasetMapping.ts
+    │   ├── testConsolidateJsonUpdatesReporting.ts
+    │   ├── testDatasetChangelog.ts
+    │   ├── testDatasetPaths.ts
+    │   ├── testInteractionClassification.ts
+    │   ├── testKnowledgeBasePipeline.ts
+    │   ├── testParseInteractionReports.ts
+    │   ├── testPerplexityIngestion.ts
+    │   ├── testUIInteractionsAdapter.ts
+    │   ├── validateInteractionsV2.ts
+    │   ├── validateKnowledgeBase.ts
+    │   ├── verifyKnowledgeStewardContract.ts
+    │   ├── verifySafetyAgentContracts.ts
+    │   ├── automation/
+    │   │   ├── supabasePhase1CsvPipeline.ts
+    │   │   ├── generated/
+    │   │   │   └── .gitkeep
+    │   │   └── sql/
+    │   │       ├── 01_backup_phase1_tables.sql
+    │   │       ├── 02_staging_ddl_and_helper.sql
+    │   │       └── 03_swap_from_staging.sql
+    │   ├── slack/
+    │   │   ├── slackApi.test.ts
+    │   │   ├── slackApi.ts
+    │   │   ├── slackEnv.ts
+    │   │   └── slackPost.ts
+    │   └── workflow/
+    │       ├── interactionUpdateWorkflow.ts
+    │       ├── linearWorkflowAlignment.test.ts
+    │       ├── linearWorkflowAlignment.ts
+    │       ├── stateMachine.test.ts
+    │       ├── stateMachine.ts
+    │       ├── transitionInteractionUpdateState.test.ts
+    │       ├── transitionInteractionUpdateState.ts
+    │       └── writePathGuard.test.ts
+    ├── src/
+    │   ├── App.tsx
+    │   ├── index.css
+    │   ├── main.tsx
+    │   ├── unknown.csv
+    │   ├── audit/
+    │   │   └── missing-evidence.csv
+    │   ├── components/
+    │   │   └── ResearchModePanel.tsx
+    │   ├── curation/
+    │   │   ├── examples/
+    │   │   │   ├── ketamine-serotonergic-opioids-report.md
+    │   │   │   └── ketamine-serotonergic-opioids.expected.json
+    │   │   ├── nl-reports/
+    │   │   │   ├── failed/
+    │   │   │   │   └── .gitkeep
+    │   │   │   ├── incoming/
+    │   │   │   │   └── .gitkeep
+    │   │   │   └── parsed/
+    │   │   │       ├── sample-ketamine-opioids.md
+    │   │   │       └── .gitkeep
+    │   │   └── prompts/
+    │   │       ├── 2cx-ndris-opioids.json
+    │   │       ├── @cx-ndris-opioids.json
+    │   │       ├── nl-report-to-jsonl.md
+    │   │       └── rapé-ndris-opioids.json
+    │   ├── data/
+    │   │   ├── aggregateNodeDecomposition.ts
+    │   │   ├── evidenceEpistemics.ts
+    │   │   ├── formal_interaction_rule_layer.json
+    │   │   ├── interactionDataset.ts
+    │   │   ├── interactionSchemaV2.ts
+    │   │   ├── priorityInteractionOverrides.ts
+    │   │   ├── researchMode.ts
+    │   │   ├── sourceLinking.ts
+    │   │   ├── substances_snapshot.json
+    │   │   └── uiInteractions.ts
+    │   ├── services/
+    │   │   └── geminiService.ts
+    │   └── types/
+    │       ├── assets.d.ts
+    │       └── markdown.d.ts
+    ├── supabase/
+    │   └── migrations/
+    │       ├── 20260501130742_phase1_hardening_interactions.sql
+    │       ├── 20260501130905_phase2_v2_tables_bootstrap.sql
+    │       ├── 20260504080000_public_interactions_enriched_view.sql
+    │       └── 20260504083000_public_class_interaction_matrix_view.sql
+    ├── .cursor/
+    │   ├── Dockerfile
+    │   ├── environment.json
+    │   ├── rules/
+    │   │   └── entheogen-rapid-manual-intake.mdc
+    │   └── skills/
+    │       ├── doppler-workspace/
+    │       │   └── SKILL.md
+    │       └── entheogen-supabase-phase1/
+    │           └── SKILL.md
+    └── .github/
+        ├── copilot-instructions.md
+        ├── FUNDING.yml
+        ├── PULL_REQUEST_TEMPLATE.md
+        ├── ISSUE_TEMPLATE/
+        │   ├── bug_report.md
+        │   └── feature_request.md
+        └── workflows/
+            ├── azure-deploy.yml
+            └── ci.yml
+```
+
+
 ================================================
 FILE: README.md
 ================================================
