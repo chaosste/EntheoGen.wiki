@@ -6701,6 +6701,7 @@ FILE: knowledge-base/archive/absorbed-updates/README.md
 This archive records one-off JSON update files that were consolidated into the
 tracked app dataset snapshot by `scripts/consolidateJsonUpdates.ts`.
 
+```
 | File absorbed | Target app snapshot | Date | Notes |
 |---|---|---|---|
 | `src/data/15_high_value_pairs.json` | `src/data/interactionDatasetV2.json` | 2026-04-25 | Absorbed by `scripts/consolidateJsonUpdates.ts`; file archived to avoid duplicate update inputs. |
@@ -6708,7 +6709,7 @@ tracked app dataset snapshot by `scripts/consolidateJsonUpdates.ts`.
 | `src/data/interactionDatasetV2_populated_unknown_pairs.json` | `src/data/interactionDatasetV2.json` | 2026-04-25 | Absorbed by `scripts/consolidateJsonUpdates.ts`; file archived to avoid duplicate update inputs. |
 | `src/data/mdma_cyp_more.json` | `src/data/interactionDatasetV2.json` | 2026-04-25 | Absorbed by `scripts/consolidateJsonUpdates.ts`; file archived to avoid duplicate update inputs. |
 | `src/data/mdma_related_upgrade_flags.json` | `src/data/interactionDatasetV2.json` | 2026-04-25 | Absorbed by `scripts/consolidateJsonUpdates.ts`; file archived to avoid duplicate update inputs. |
-
+```
 
 
 ================================================
@@ -6720,6 +6721,8 @@ FILE: knowledge-base/extracted/claims/.gitkeep
 ================================================
 FILE: knowledge-base/extracted/claims/pending/alma_ayahuasca_interactions_dataset.claims.json
 ================================================
+
+```
 {
   "source_id": "alma_ayahuasca_interactions_dataset",
   "source_path": "sources/expert-guidelines/alma_ayahuasca_interactions_dataset.md",
@@ -6813,12 +6816,14 @@ FILE: knowledge-base/extracted/claims/pending/alma_ayahuasca_interactions_datase
     }
   ]
 }
-
+```
 
 
 ================================================
 FILE: knowledge-base/extracted/claims/pending/Benjamin-Malcolm-PharmD-MPH-2023-Ayahuasca-and-Drug-Interaction.claims.json
 ================================================
+
+```
 {
   "source_id": "Benjamin-Malcolm-PharmD-MPH-2023-Ayahuasca-and-Drug-Interaction",
   "source_path": "sources/expert-guidelines/Benjamin-Malcolm-PharmD-MPH-2023-Ayahuasca-and-Drug-Interaction.md",
@@ -7388,3 +7393,4 @@ FILE: knowledge-base/extracted/claims/pending/Benjamin-Malcolm-PharmD-MPH-2023-A
     {
       "claim_id": "Benjamin-Malcolm-PharmD-MPH-2023-Ayahuasca-and-Drug-Interaction_8_2ff96bd3d8",
       "source_id": 
+```
